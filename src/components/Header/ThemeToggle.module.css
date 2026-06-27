@@ -1,0 +1,56 @@
+.actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.iconBtn,
+.themeBtn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s var(--ease-smooth);
+  font-family: inherit;
+}
+
+.iconBtn:hover,
+.themeBtn:hover {
+  background: var(--surface-hover);
+  color: var(--text);
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow);
+}
+
+.iconBtn:active,
+.themeBtn:active {
+  transform: translateY(0);
+}
+
+.iconBtn.active {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.themeBtn {
+  position: relative;
+  overflow: hidden;
+}
+
+.iconWrap {
+  display: inline-block;
+  transition: transform 0.4s var(--ease-spring);
+}
+
+.themeBtn:hover .iconWrap {
+  transform: rotate(20deg) scale(1.1);
+}
